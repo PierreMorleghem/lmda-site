@@ -69,8 +69,8 @@ footer p{margin:.2rem 0}
 
 #salles>h2,#infos h2{text-align:center}
 
-.hero{padding:15vh 5vw 16vh;background:radial-gradient(ellipse 58% 70% at 50% 50%,rgba(12,22,34,.78),rgba(12,22,34,.18) 100%),url(hero-illustration.svg?v=5) center top/cover no-repeat;color:#fff}
-@media(max-width:640px){.hero{background:linear-gradient(rgba(12,22,34,.55),rgba(12,22,34,.65)),url(hero-illustration.svg?v=5) 20% top/cover no-repeat}}
+.hero{padding:15vh 5vw 16vh;background:radial-gradient(ellipse 58% 70% at 50% 50%,rgba(12,22,34,.78),rgba(12,22,34,.18) 100%),url(hero-illustration.svg?v=6) center top/cover no-repeat;color:#fff}
+@media(max-width:640px){.hero{background:linear-gradient(rgba(12,22,34,.55),rgba(12,22,34,.65)),url(hero-illustration.svg?v=6) 20% top/cover no-repeat}}
 .hero .kicker{color:var(--cyan)}
 .hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero .lead{color:#f3f3f3;text-shadow:0 1px 12px rgba(0,0,0,.35)}
