@@ -23,12 +23,7 @@
   <!-- barre murale + cabinet bois -->
   <rect x="0" y="398" width="800" height="9" rx="4" fill="#e9a35a"/>
   <g stroke="#7a4a1e" stroke-width="4"><path d="M60 407V440M220 407V440M380 407V440M540 407V440"/></g>
-  <g>
-    <rect x="470" y="418" width="330" height="54" fill="#f0883a" opacity=".6"/>
-    <rect x="470" y="418" width="330" height="54" fill="none" stroke="#7a3d12" stroke-width="5"/>
-    <path d="M580 418V472M690 418V472" stroke="#7a3d12" stroke-width="5"/>
-    <rect x="470" y="410" width="330" height="9" rx="4" fill="#e9a35a"/>
-  </g>
+  
   <!-- poteau blanc -->
 
   <!-- ============ SALLE ÉVASION (droite) ============ -->
