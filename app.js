@@ -1,5 +1,5 @@
 // À compléter : adresse e-mail qui reçoit les demandes de réservation
-var CONTACT_EMAIL = "";
+var CONTACT_EMAIL = "info@lmda.be";
 document.getElementById("form").addEventListener("submit", function (e) {
   e.preventDefault();
   var f = new FormData(e.target);
