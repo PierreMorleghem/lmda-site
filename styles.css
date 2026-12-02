@@ -59,3 +59,7 @@ footer p{margin:.2rem 0}
 #status.ok{color:#7dffa0}
 #status.err{color:#ffb4a0}
 .btn:disabled{opacity:.6;cursor:wait}
+
+.social{display:flex;gap:1.2rem;justify-content:center;margin:1.4rem 0 .6rem}
+.social a{color:#fff;display:inline-flex;padding:.55rem;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);transition:transform .15s,color .15s,box-shadow .15s}
+.social a:hover{color:var(--orange);box-shadow:inset 0 0 0 2px var(--orange);transform:translateY(-2px)}
