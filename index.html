@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Maison des Artistes – Location de salles de danse à Namur</title>
+<meta name="description" content="Deux salles de danse à louer à Namur : Salle Inspiration (136 m²) et Salle Évasion (87 m²). Tarifs à l'heure, à la journée, à la semaine ou au mois.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top"><img src="logo.svg" alt="La Maison des Artistes"></a>
+  <nav>
+    <a href="#salles">Les salles</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#infos">Infos pratiques</a>
+    <a class="btn small" href="#contact">Réserver</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="kicker">Namur · Location de salles de danse</p>
+    <h1>Un espace pour <em>danser</em>, enseigner, créer.</h1>
+    <p class="lead">Deux salles lumineuses, sonorisées, avec vestiaires et sanitaires. À l'heure, à la journée ou à l'année.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Demander une réservation</a>
+      <a class="btn ghost" href="#tarifs">Voir les tarifs</a>
+    </div>
+  </section>
+
+  <section id="salles" class="wrap">
+    <h2>Les salles</h2>
+    <div class="cards">
+      <article class="card c1">
+        <h3>Salle Inspiration</h3>
+        <p class="big">136 m²</p>
+        <p>Jusqu'à <strong>100 personnes</strong>. Idéale pour les cours collectifs, stages, spectacles et répétitions de groupe.</p>
+        <p class="price">dès 20 €/heure</p>
+      </article>
+      <article class="card c2">
+        <h3>Salle Évasion</h3>
+        <p class="big">87 m²</p>
+        <p>Jusqu'à <strong>70 personnes</strong>. Parfaite pour les cours réguliers, les petits groupes et les ateliers.</p>
+        <p class="price">dès 15 €/heure</p>
+      </article>
+    </div>
+    <div class="gallery">
+      <img src="salle-1.jpg" alt="Grande salle de danse lumineuse avec barres" loading="lazy">
+      <img src="salle-2.jpg" alt="Salle de danse avec parquet, miroirs et barres" loading="lazy">
+    </div>
+    <ul class="chips">
+      <li>Sonorisation dans chaque salle</li>
+      <li>Vestiaires</li>
+      <li>Sanitaires</li>
+      <li>Ouvert tous les jours de 7h à 22h</li>
+    </ul>
+  </section>
+
+  <section id="tarifs" class="band">
+    <div class="wrap">
+      <h2>Tarifs</h2>
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>Formule</th><th>Salle Inspiration<br><small>136 m²</small></th><th>Salle Évasion<br><small>87 m²</small></th></tr></thead>
+        <tbody>
+          <tr><td>À l'heure</td><td>20 €</td><td>15 €</td></tr>
+          <tr><td>Demi-journée (4h)</td><td>60 €</td><td>40 €</td></tr>
+          <tr><td>Journée (8h)</td><td>100 €</td><td>70 €</td></tr>
+          <tr><td>Semaine (5 jours de 8h)</td><td>500 €</td><td>360 €</td></tr>
+          <tr><td>Mois</td><td>1 850 €</td><td>1 350 €</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note">Location régulière à l'année : un contrat de location est établi. Paiement en début de mois (cash, QR ou virement).</p>
+    </div>
+  </section>
+
+  <section id="infos" class="wrap">
+    <h2>Infos pratiques</h2>
+    <div class="grid2">
+      <div>
+        <h3>Adresse</h3>
+        <p>Place Monseigneur Heylen 11<br>5000 Namur</p>
+        <h3>Horaires</h3>
+        <p>Tous les jours de 7h à 22h. Disponibilités sur demande.</p>
+      </div>
+      <div>
+        <h3>À savoir</h3>
+        <ul>
+          <li>Annulation gratuite et remboursée jusqu'à 72h avant la location.</li>
+          <li>Chaussures propres dans les salles ; seule l'eau est autorisée.</li>
+          <li>Les moins de 18 ans doivent être accompagnés d'un adulte.</li>
+          <li>Respect, tolérance et bienveillance : le règlement d'ordre intérieur est remis à la réservation.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band dark">
+    <div class="wrap narrow">
+      <h2>Demander une réservation</h2>
+      <p>Dites-nous quelle salle, quand et pour quelle activité. On vous répond rapidement.</p>
+      <form id="form">
+        <label>Nom<input name="nom" required></label>
+        <label>Téléphone ou e-mail<input name="contact" required></label>
+        <label>Salle
+          <select name="salle">
+            <option>Salle Inspiration (136 m²)</option>
+            <option>Salle Évasion (87 m²)</option>
+            <option>Les deux salles</option>
+          </select>
+        </label>
+        <label>Activité et créneaux souhaités<textarea name="message" rows="4" required placeholder="Ex. cours de danse enfants, le mardi de 17h à 19h, à l'année"></textarea></label>
+        <button class="btn" type="submit">Envoyer ma demande</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img class="foot-logo" src="logo.svg" alt="La Maison des Artistes">
+  <p>Place Monseigneur Heylen 11, 5000 Namur</p>
+  <p class="small-text">PNP INVEST SRL · TVA 1002.891.908</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
