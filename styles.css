@@ -55,3 +55,7 @@ footer p{margin:.2rem 0}
 .foot-logo{height:70px;width:auto;margin:0 auto .8rem;display:block;filter:brightness(0) invert(1)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:1.5rem}
 .gallery img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:20px;display:block}
+#status{margin:.5rem 0 0;font-weight:500}
+#status.ok{color:#7dffa0}
+#status.err{color:#ffb4a0}
+.btn:disabled{opacity:.6;cursor:wait}
