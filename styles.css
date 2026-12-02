@@ -66,3 +66,5 @@ footer p{margin:.2rem 0}
 
 .map{margin-top:2rem;display:grid;gap:1rem;justify-items:start}
 .map iframe{width:100%;border-radius:20px;display:block}
+
+#salles>h2,#infos h2{text-align:center}
