@@ -68,3 +68,8 @@ footer p{margin:.2rem 0}
 .map iframe{width:100%;border-radius:20px;display:block}
 
 #salles>h2,#infos h2{text-align:center}
+
+.hero{padding:15vh 5vw 16vh;background:linear-gradient(rgba(18,34,52,.58),rgba(18,34,52,.74)),url(hero.jpg) center 60%/cover no-repeat;color:#fff}
+.hero .kicker{color:var(--cyan)}
+.hero h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero .lead{color:#f3f3f3;text-shadow:0 1px 12px rgba(0,0,0,.35)}
